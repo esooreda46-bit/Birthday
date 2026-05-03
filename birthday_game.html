@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Birthday Game ❤️</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      color: #fff;
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+    }
+    .container {
+      margin-top: 100px;
+      padding: 20px;
+    }
+    button {
+      padding: 15px 25px;
+      font-size: 18px;
+      border: none;
+      border-radius: 25px;
+      cursor: pointer;
+      margin: 10px;
+      transition: 0.3s;
+    }
+    #yes {
+      background-color: #ff4d6d;
+      color: white;
+    }
+    #no {
+      background-color: #6c757d;
+      color: white;
+      position: absolute;
+    }
+    h1 {
+      font-size: 30px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Happy Birthday 7d7oda ❤️🎂</h1>
+    <p>Level 1: Do you love me, 7d7oda? 😏</p>
+    <button onclick="nextLevel()">Yes 😍</button>
+  </div>
+
+  <script>
+    function nextLevel() {
+      document.body.innerHTML = `
+        <div class="container">
+          <h1>Level 2 💖</h1>
+          <p>7d7oda… would you go on a date with me? 😌</p>
+          <button id="yes" onclick="levelThree()">Yes 💘</button>
+          <button id="no" onmouseover="moveButton()">No 😜</button>
+        </div>
+      `;
+    }
+
+    function moveButton() {
+      const btn = document.getElementById("no");
+      btn.style.top = Math.random() * window.innerHeight + "px";
+      btn.style.left = Math.random() * window.innerWidth + "px";
+    }
+
+    function levelThree() {
+      document.body.innerHTML = `
+        <div class="container">
+          <h1>Level 3 😈❤️</h1>
+          <p>One last question, birthday boy…</p>
+          <p>Are you ready to be spoiled today? 😌🎁</p>
+          <button id="yes" onclick="finalLevel()">Obviously 😎</button>
+        </div>
+      `;
+    }
+
+    function finalLevel() {
+      document.body.innerHTML = `
+        <div class="container">
+          <h1>YAYYY ❤️❤️❤️</h1>
+          <p>7d7oda just agreed to go out with me 😍</p>
+          <p>And btw… you didn’t really have a choice 😌❤️</p>
+          <p>So get ready… I’m taking you out 🎉🔥</p>
+        </div>
+      `;
+    }
+  </script>
+</body>
+</html>
